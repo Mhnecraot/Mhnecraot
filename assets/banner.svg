@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
   <title id="title">Mhnecraot's little workshop — 把复杂的东西，做成可以玩的小世界。</title>
-  <desc id="desc">三个原创互动实验：包灯、哈希兽、联邦群岛。</desc>
+  <desc id="desc">五个原创互动实验：包灯、哈希兽、联邦群岛、夜巡 NOC、守门人（请求，请出示！）。</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#153642"/>
@@ -8,13 +8,17 @@
       <stop offset="1" stop-color="#0b222c"/>
     </linearGradient>
     <radialGradient id="glow" cx=".5" cy=".5" r=".5">
-      <stop offset="0" stop-color="#ffd05a" stop-opacity=".25"/>
-      <stop offset=".6" stop-color="#ffd05a" stop-opacity=".07"/>
+      <stop offset="0" stop-color="#ffd05a" stop-opacity=".23"/>
+      <stop offset=".6" stop-color="#ffd05a" stop-opacity=".06"/>
       <stop offset="1" stop-color="#ffd05a" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glow2" cx=".5" cy=".5" r=".5">
       <stop offset="0" stop-color="#6fd2bf" stop-opacity=".2"/>
       <stop offset="1" stop-color="#6fd2bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow3" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ff4b91" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#ff4b91" stop-opacity="0"/>
     </radialGradient>
     <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.3" fill="#b6d3ca" opacity=".28"/>
@@ -28,82 +32,129 @@
   <rect x="1.5" y="1.5" width="1277" height="317" rx="27" fill="none" stroke="#e8dbb6" stroke-opacity=".2" stroke-width="3"/>
   <rect x="580" y="0" width="700" height="320" fill="url(#dots)" opacity=".6"/>
   <path d="M0 320V232c14-25 22-46 22-76V0h300v320Z" fill="url(#lines)" opacity=".55"/>
-  <circle cx="1050" cy="105" r="310" fill="url(#glow)"/>
+  <circle cx="1050" cy="105" r="380" fill="url(#glow)"/>
   <circle cx="120" cy="320" r="280" fill="url(#glow2)"/>
+  <circle cx="1130" cy="260" r="260" fill="url(#glow3)"/>
 
-  <!-- faint hand-drawn trails linking the three little experiments -->
-  <path d="M884 46C948 10 1080 8 1218 41" fill="none" stroke="#7bcbbd" stroke-width="2" stroke-dasharray="3 10" stroke-linecap="round" opacity=".55"/>
-  <path d="M888 296c82 6 190 7 297-7" fill="none" stroke="#7bcbbd" stroke-width="1.5" stroke-dasharray="2 11" stroke-linecap="round" opacity=".35"/>
+  <!-- faint hand-drawn trails behind the five little experiments -->
+  <path d="M744 38C890 6 1080 8 1234 41" fill="none" stroke="#7bcbbd" stroke-width="2" stroke-dasharray="3 10" stroke-linecap="round" opacity=".42"/>
+  <path d="M782 286c92 6 250 8 448-5" fill="none" stroke="#7bcbbd" stroke-width="1.5" stroke-dasharray="2 11" stroke-linecap="round" opacity=".28"/>
   <g fill="#ffd05a">
-    <path d="M862 62l3.5 10 10 3.5-10 3.5-3.5 10-3.5-10-10-3.5 10-3.5Z"/>
-    <circle cx="1242" cy="86" r="3"/>
+    <path d="M749 55l3.2 9.2 9.2 3.2-9.2 3.2-3.2 9.2-3.2-9.2-9.2-3.2 9.2-3.2Z" opacity=".9"/>
+    <circle cx="1247" cy="62" r="2.8"/>
   </g>
   <g fill="#79d6c4">
-    <circle cx="1128" cy="30" r="2.5"/>
-    <path d="M850 236l2.6 7.4 7.4 2.6-7.4 2.6-2.6 7.4-2.6-7.4-7.4-2.6 7.4-2.6Z"/>
+    <circle cx="1008" cy="26" r="2.5"/>
+    <path d="M1240 255l2.4 6.8 6.8 2.4-6.8 2.4-2.4 6.8-2.4-6.8-6.8-2.4 6.8-2.4Z"/>
   </g>
 
   <!-- copy block -->
   <g font-family="'Cascadia Code','SFMono-Regular',Consolas,monospace">
     <text x="60" y="57" fill="#80d5c4" font-size="12.5" font-weight="600" letter-spacing="2.5">MHNECRAOT / TINY EXPERIMENTS LAB</text>
-    <circle cx="817" cy="52" r="4" fill="#ef5b3f"/>
+    <circle cx="741" cy="52" r="4" fill="#ef5b3f"/>
+    <text x="754" y="56" fill="#b6d3ca" font-size="10.5" font-weight="600" letter-spacing="1.5">NOW 05</text>
   </g>
   <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Noto Sans CJK SC',sans-serif" font-weight="900">
     <text x="57" y="133" fill="#f8f3df" font-size="53" letter-spacing="1">把复杂的东西，</text>
     <text x="57" y="207" fill="#f8f3df" font-size="53" letter-spacing="1">做成<tspan fill="#ffd05a">可以玩</tspan>的小世界。</text>
   </g>
   <path d="M60 232c65-8 133-8 198 0s133 8 198 0 132-8 196 1" fill="none" stroke="#ef5b3f" stroke-width="3.5" stroke-linecap="round" opacity=".9"/>
-  <text x="60" y="278" fill="#a8c4c0" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="15.5" font-weight="500" letter-spacing="1.2">网络工程 · 联邦学习 · 生成艺术　/　三个原创互动实验，点开就能玩。</text>
+  <text x="60" y="277" fill="#a8c4c0" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="14.5" font-weight="500" letter-spacing="1">网络工程 · 联邦学习 · 生成艺术 · 安全　/　五个原创互动实验，点开就能玩。</text>
 
   <!-- Tile 01 · Packet Lantern -->
-  <g transform="translate(862 64) rotate(-5 63 96)">
-    <rect x="4" y="7" width="126" height="188" rx="26" fill="#06141b" opacity=".55"/>
-    <rect width="126" height="188" rx="26" fill="#ffd05a" stroke="#091f29" stroke-width="4"/>
-    <text x="18" y="30" fill="#12303c" font-family="'Cascadia Code',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1">01</text>
-    <g transform="translate(34 46)" fill="none" stroke="#12303c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M29 4v7M17 13h24M13 34c0-12 6-16 16-16s16 4 16 16v14c0 11-6 16-16 16s-16-5-16-16V34Z"/>
-      <path d="M29 24c-8 6-10 13-10 21 0 6 3 10 10 13 7-3 10-7 10-13 0-8-2-15-10-21Z" fill="#ef5b3f" stroke="none"/>
-      <path d="M22 70h14" stroke-width="3"/>
+  <g transform="translate(742 86) rotate(-8 51.66 77.1)">
+    <g transform="scale(.82)">
+      <rect x="4" y="7" width="126" height="188" rx="26" fill="#06141b" opacity=".55"/>
+      <rect width="126" height="188" rx="26" fill="#ffd05a" stroke="#091f29" stroke-width="4"/>
+      <text x="18" y="31" fill="#12303c" font-family="'Cascadia Code',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1">01</text>
+      <g transform="translate(34 46)" fill="none" stroke="#12303c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M29 4v7M17 13h24M13 34c0-12 6-16 16-16s16 4 16 16v14c0 11-6 16-16 16s-16-5-16-16V34Z"/>
+        <path d="M29 24c-8 6-10 13-10 21 0 6 3 10 10 13 7-3 10-7 10-13 0-8-2-15-10-21Z" fill="#ef5b3f" stroke="none"/>
+        <path d="M22 70h14" stroke-width="3"/>
+      </g>
+      <text x="63" y="157" text-anchor="middle" fill="#102b36" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="23" font-weight="900" letter-spacing="2">包灯</text>
+      <text x="63" y="175" text-anchor="middle" fill="#102b36" font-family="'Cascadia Code',Consolas,monospace" font-size="8" font-weight="700" letter-spacing="1.2" opacity=".75">PACKET LANTERN</text>
     </g>
-    <text x="63" y="156" text-anchor="middle" fill="#102b36" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="22" font-weight="900" letter-spacing="2">包灯</text>
-    <text x="63" y="174" text-anchor="middle" fill="#102b36" font-family="'Cascadia Code',Consolas,monospace" font-size="8" font-weight="700" letter-spacing="1.2" opacity=".75">PACKET LANTERN</text>
   </g>
 
   <!-- Tile 02 · Hashimal -->
-  <g transform="translate(984 49) rotate(1.4 63 96)">
-    <rect x="4" y="7" width="126" height="188" rx="26" fill="#06141b" opacity=".55"/>
-    <rect width="126" height="188" rx="26" fill="#d8ed86" stroke="#091f29" stroke-width="4"/>
-    <text x="18" y="30" fill="#1d2b22" font-family="'Cascadia Code',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1">02</text>
-    <g transform="translate(18 38)">
-      <path d="M45 35C25 35 12 51 12 72c0 22 13 36 33 36s33-14 33-36c0-21-13-37-33-37Z" fill="#1d2b22"/>
-      <path d="M45 35c0-15 12-23 27-22-2 13-10 20-27 22Z" fill="#ef5b3f" stroke="#1d2b22" stroke-width="2.5" stroke-linejoin="round"/>
-      <circle cx="32" cy="70" r="5.6" fill="#d8ed86"/>
-      <circle cx="58" cy="70" r="5.6" fill="#d8ed86"/>
-      <path d="M36 85c6 5 12 5 18 0" fill="none" stroke="#d8ed86" stroke-width="4" stroke-linecap="round"/>
-      <circle cx="20" cy="82" r="3.2" fill="#ef5b3f" opacity=".8"/>
-      <circle cx="70" cy="82" r="3.2" fill="#ef5b3f" opacity=".8"/>
+  <g transform="translate(841 70) rotate(-4 51.66 77.1)">
+    <g transform="scale(.82)">
+      <rect x="4" y="7" width="126" height="188" rx="26" fill="#06141b" opacity=".55"/>
+      <rect width="126" height="188" rx="26" fill="#d8ed86" stroke="#091f29" stroke-width="4"/>
+      <text x="18" y="31" fill="#1d2b22" font-family="'Cascadia Code',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1">02</text>
+      <g transform="translate(18 38)">
+        <path d="M45 35C25 35 12 51 12 72c0 22 13 36 33 36s33-14 33-36c0-21-13-37-33-37Z" fill="#1d2b22"/>
+        <path d="M45 35c0-15 12-23 27-22-2 13-10 20-27 22Z" fill="#ef5b3f" stroke="#1d2b22" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="32" cy="70" r="5.6" fill="#d8ed86"/>
+        <circle cx="58" cy="70" r="5.6" fill="#d8ed86"/>
+        <path d="M36 85c6 5 12 5 18 0" fill="none" stroke="#d8ed86" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="20" cy="82" r="3.2" fill="#ef5b3f" opacity=".8"/>
+        <circle cx="70" cy="82" r="3.2" fill="#ef5b3f" opacity=".8"/>
+      </g>
+      <text x="63" y="157" text-anchor="middle" fill="#1d2b22" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="22" font-weight="900" letter-spacing="1.2">哈希兽</text>
+      <text x="63" y="175" text-anchor="middle" fill="#1d2b22" font-family="'Cascadia Code',Consolas,monospace" font-size="8" font-weight="700" letter-spacing="1.5" opacity=".75">HASHIMAL</text>
     </g>
-    <text x="63" y="156" text-anchor="middle" fill="#1d2b22" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="22" font-weight="900" letter-spacing="1.5">哈希兽</text>
-    <text x="63" y="174" text-anchor="middle" fill="#1d2b22" font-family="'Cascadia Code',Consolas,monospace" font-size="8" font-weight="700" letter-spacing="1.5" opacity=".75">HASHIMAL</text>
   </g>
 
   <!-- Tile 03 · Federated Isles -->
-  <g transform="translate(1104 67) rotate(6 63 96)">
-    <rect x="4" y="7" width="126" height="188" rx="26" fill="#06141b" opacity=".55"/>
-    <rect width="126" height="188" rx="26" fill="#7bd3c7" stroke="#091f29" stroke-width="4"/>
-    <text x="18" y="30" fill="#12303c" font-family="'Cascadia Code',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1">03</text>
-    <circle cx="88" cy="52" r="14" fill="#ffd05a" stroke="#12303c" stroke-width="2.5"/>
-    <g stroke="#12303c" stroke-width="3" stroke-linecap="round">
-      <path d="M38 48l8 4M85 72l-7 5" opacity=".55" stroke="#fff8df"/>
+  <g transform="translate(940 54)">
+    <g transform="scale(.82)">
+      <rect x="4" y="7" width="126" height="188" rx="26" fill="#06141b" opacity=".55"/>
+      <rect width="126" height="188" rx="26" fill="#7bd3c7" stroke="#091f29" stroke-width="4"/>
+      <text x="18" y="31" fill="#12303c" font-family="'Cascadia Code',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1">03</text>
+      <circle cx="88" cy="52" r="14" fill="#ffd05a" stroke="#12303c" stroke-width="2.5"/>
+      <g stroke="#12303c" stroke-width="3" stroke-linecap="round">
+        <path d="M38 48l8 4M85 72l-7 5" opacity=".55" stroke="#fff8df"/>
+      </g>
+      <g>
+        <path d="M44 111L58 94h16l14 17v41H44Z" fill="#fbf7e9" stroke="#12303c" stroke-width="3.5" stroke-linejoin="round"/>
+        <path d="M54 94l12-13 12 13Z" fill="#ef5b3f" stroke="#12303c" stroke-width="3.5" stroke-linejoin="round"/>
+        <rect x="55" y="107" width="22" height="12" rx="3" fill="#ffd05a" stroke="#12303c" stroke-width="2.5"/>
+        <path d="M66 117v22M48 144h36" stroke="#12303c" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M38 147c7 4 12 4 18 0s12-4 18 0 12 4 18 0" fill="none" stroke="#12303c" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+      <text x="63" y="166" text-anchor="middle" fill="#10313a" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',Georgia,serif" font-size="20" font-weight="900" letter-spacing="1">联邦群岛</text>
+      <text x="63" y="181" text-anchor="middle" fill="#10313a" font-family="'Cascadia Code',Consolas,monospace" font-size="7.2" font-weight="700" letter-spacing=".7" opacity=".75">FEDERATED ISLES</text>
     </g>
-    <g>
-      <path d="M44 111L58 94h16l14 17v41H44Z" fill="#fbf7e9" stroke="#12303c" stroke-width="3.5" stroke-linejoin="round"/>
-      <path d="M54 94l12-13 12 13Z" fill="#ef5b3f" stroke="#12303c" stroke-width="3.5" stroke-linejoin="round"/>
-      <rect x="55" y="107" width="22" height="12" rx="3" fill="#ffd05a" stroke="#12303c" stroke-width="2.5"/>
-      <path d="M66 117v22M48 144h36" stroke="#12303c" stroke-width="3.5" stroke-linecap="round"/>
-      <path d="M38 147c7 4 12 4 18 0s12-4 18 0 12 4 18 0" fill="none" stroke="#12303c" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Tile 04 · Campus Nightwatch -->
+  <g transform="translate(1039 70) rotate(4 51.66 77.1)">
+    <g transform="scale(.82)">
+      <rect x="4" y="7" width="126" height="188" rx="26" fill="#06141b" opacity=".55"/>
+      <rect width="126" height="188" rx="26" fill="#1d1b46" stroke="#091f29" stroke-width="4"/>
+      <text x="18" y="31" fill="#c7f36b" font-family="'Cascadia Code',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1">04</text>
+      <g fill="#fff4df" opacity=".55">
+        <circle cx="24" cy="55" r="1.5"/>
+        <circle cx="93" cy="43" r="1.2"/>
+        <circle cx="107" cy="70" r="1.5"/>
+      </g>
+      <path d="M77 47a22 22 0 1 0 17 36 19 19 0 0 1-17-36Z" fill="#c7f36b"/>
+      <path d="M17 112h21l7-7 8 14 8-29 9 39 8-23 7 6h26" fill="none" stroke="#ff7a63" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="105" cy="111" r="2.5" fill="#ffd04d"/>
+      <text x="63" y="157" text-anchor="middle" fill="#f8f3df" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="20" font-weight="900" letter-spacing="1">夜巡 NOC</text>
+      <text x="63" y="175" text-anchor="middle" fill="#b9b7dd" font-family="'Cascadia Code',Consolas,monospace" font-size="6.7" font-weight="700" letter-spacing=".85">CAMPUS NIGHTWATCH</text>
     </g>
-    <text x="63" y="166" text-anchor="middle" fill="#10313a" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',Georgia,serif" font-size="19" font-weight="900" letter-spacing="1">联邦群岛</text>
-    <text x="63" y="180" text-anchor="middle" fill="#10313a" font-family="'Cascadia Code',Consolas,monospace" font-size="7.2" font-weight="700" letter-spacing=".7" opacity=".75">FEDERATED ISLES</text>
+  </g>
+
+  <!-- Tile 05 · Request, Please! -->
+  <g transform="translate(1138 86) rotate(8 51.66 77.1)">
+    <g transform="scale(.82)">
+      <rect x="4" y="7" width="126" height="188" rx="26" fill="#06141b" opacity=".55"/>
+      <rect width="126" height="188" rx="26" fill="#ff4b91" stroke="#091f29" stroke-width="4"/>
+      <text x="18" y="31" fill="#1a1424" font-family="'Cascadia Code',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1">05</text>
+      <circle cx="102" cy="29" r="8" fill="#2f5fe9" stroke="#1a1424" stroke-width="2.5"/>
+      <g transform="translate(22 39) rotate(-7 40 37)">
+        <rect x="10" y="22" width="70" height="50" rx="13" fill="#ffd04d" stroke="#1a1424" stroke-width="4"/>
+        <path d="m26 46 13 13 29-29" fill="none" stroke="#1a1424" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g fill="#fff4df" opacity=".9">
+        <path d="M99 85l2.4 6.8 6.8 2.4-6.8 2.4-2.4 6.8-2.4-6.8-6.8-2.4 6.8-2.4Z"/>
+        <circle cx="23" cy="100" r="2.5"/>
+      </g>
+      <text x="63" y="157" text-anchor="middle" fill="#1a1424" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="23" font-weight="900" letter-spacing="1.4">守门人</text>
+      <text x="63" y="175" text-anchor="middle" fill="#1a1424" font-family="'Cascadia Code',Consolas,monospace" font-size="7.2" font-weight="700" letter-spacing=".7" opacity=".85">REQUEST, PLEASE!</text>
+    </g>
   </g>
 </svg>

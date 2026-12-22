@@ -1,16 +1,16 @@
 <div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Mhnecraot 的小工坊：把复杂的东西，做成可以玩的小世界。三个原创互动实验：包灯、哈希兽、联邦群岛。">
+  <img src="./assets/banner.svg" width="100%" alt="Mhnecraot 的小工坊：把复杂的东西，做成可以玩的小世界。五个原创互动实验：包灯、哈希兽、联邦群岛、夜巡 NOC、守门人。">
 </div>
 
 <h2 align="center">嗨，我是 Mhnecraot。</h2>
 
 <p align="center">
-  网络工程 × 联邦学习 × 一点点奇思妙想。<br>
+  网络工程 × 联邦学习 × 安全 × 一点点奇思妙想。<br>
   我喜欢把硬核的东西剥开，做成可以点开玩的小世界。
 </p>
 
 <p align="center">
-  <sub>↓ 三个可以立刻玩的原创小实验 · 全部纯前端 · 免登录 · 在线可玩 ↓</sub>
+  <sub>↓ 五个可以立刻玩的原创小实验 · 全部纯前端 · 免登录 · 在线可玩 ↓</sub>
 </p>
 
 ---
@@ -66,27 +66,52 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="54%" valign="top">
+      <a href="https://mhnecraot.github.io/campus-network-monitor/">
+        <img src="./assets/noc-preview.jpg" width="100%" alt="夜巡 NOC：紫蓝色夜间值班室，左边是宿舍区卡成 PPT 的深夜工单，右边是校园网生命体征与发光区域地图">
+      </a>
+    </td>
+    <td width="46%" valign="top">
+      <h3>04 · 夜巡 NOC <sub>Campus Nightwatch</sub></h3>
+      <p><b>校园网睡着了，它的心跳还在。</b></p>
+      <p>从「校园网络监控系统」课程作业重做而来的夜间网络急诊室：你是值夜班的网管，面前有五张有点好笑的工单、四块实时体征和一张会闪烁的校园脉搏地图。读线索、选处置、等结案；误判不是结束，而是一堂带事故后果的课。监控不止是仪表盘，它也可以是“先听，再动手”的推理游戏。</p>
+      <p><code>网络运维</code> <code>互动诊断</code> <code>SVG 地图</code> <code>纯前端</code></p>
+      <p><a href="https://mhnecraot.github.io/campus-network-monitor/"><b>▶ 在线值夜班</b></a> &nbsp;·&nbsp; <a href="https://github.com/Mhnecraot/campus-network-monitor">源代码</a></p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="54%" valign="top">
+      <a href="https://mhnecraot.github.io/network-security-lab/">
+        <img src="./assets/gate-preview.jpg" width="100%" alt="请求，请出示！：亮黄色与蓝色波普风的数据俱乐部门口，一张访客通行证写着 GET / HTTP/1.1，下面是请进与拦下两个大按钮">
+      </a>
+    </td>
+    <td width="46%" valign="top">
+      <h3>05 · 守门人 <sub>Request, Please!</sub></h3>
+      <p><b>每个 HTTP 请求都是一位访客。看懂它，再决定放行还是拦下。</b></p>
+      <p>从渗透测试实验报告翻到防守那一面：14 位访客排着队来到数据俱乐部门口，有姓 O'Brien 的教授，也有满口 URL 编码的魔术师。你是门卫，读请求、看上下文、盖章「请进」或「拦下」。错一次不会出局，会得到一道真正该上的防线——参数化查询、输出编码、对象归属校验、CSRF Token，还是别让整栋宿舍为一个共享 IP 背锅。</p>
+      <p><code>应用安全</code> <code>HTTP</code> <code>逻辑推理</code> <code>纯前端</code></p>
+      <p><a href="https://mhnecraot.github.io/network-security-lab/"><b>▶ 在线守门</b></a> &nbsp;·&nbsp; <a href="https://github.com/Mhnecraot/network-security-lab">源代码</a></p>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ### 这个小工坊的偏好
 
-- **先好玩，再谈技术。** 每个项目都得有一个让人想点一下的钩子：一封半夜的信、一只从词里钻出来的兽、一张会随三座岛一起学会看海的地图。
-- **能纯前端就纯前端。** 三个项目都没有后端、没有追踪、没有要安装的依赖。代码短到可以一个下午读完，想法却希望能被多玩一会儿。
-- **认真对待细节。** 响应式布局、键盘可操作、`prefers-reduced-motion`、真实浏览器里的端到端测试，以及可复现的自动化测试；三个项目全部在 MIT 协议下开源。
-- **让专业变得可以触摸。** 网络工程和联邦学习不该只躺在实验报告里——它们也可以是灯、是岛、是可以亲手拨动的滑块。
-
-<details>
-<summary><b>更早的课程实践（保留归档）</b></summary>
-<br>
-
-- **[校园网络监控系统](https://github.com/Mhnecraot/campus-network-monitor)** — Python + Zabbix 的课程实践：设备状态与流量监控、告警、VLAN / ACL 配置。
-- **[网络安全实验](https://github.com/Mhnecraot/network-security-lab)** — Kali、Wireshark、Burp Suite、sqlmap 的入门实验与防御笔记。
-
-</details>
+- **先好玩，再谈技术。** 每个项目都得有一个让人想点一下的钩子：一封半夜的信、一只从词里钻出来的兽、一张会随三座岛一起学会看海的地图、一张会呼救的流量心电图纸、一张需要盖章的访客通行证。
+- **能纯前端就纯前端。** 五个项目都没有后端、没有追踪、没有要安装的依赖。代码短到可以一个下午读完，想法却希望能被多玩一会儿。
+- **认真对待细节。** 响应式布局、键盘可操作、`prefers-reduced-motion`、真实浏览器里的端到端测试，以及可复现的自动化测试；五个项目全部在 MIT 协议下开源。
+- **让专业变得可以触摸。** 网络工程、联邦学习和网络安全不该只躺在实验报告里——它们也可以是灯、是岛、是滑块，是一张会呼救的心电图和一张要盖章的通行证。最初的两个课程作业也保留了原仓库名，旧版完整归档在各自仓库的 `archive/course-project/` 里。
 
 ---
 
 <div align="center">
   <sub>把复杂的东西，做成可以玩的小世界。</sub><br>
-  <sub>© 2026 Mhnecraot · 每个新项目都在 GitHub 上开源，也都点了就能玩。</sub>
+  <sub>© 2026 Mhnecraot · 每个项目都在 GitHub 上开源，也都点了就能玩。</sub>
 </div>
