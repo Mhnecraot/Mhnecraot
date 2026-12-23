@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
   <title id="title">Mhnecraot's little workshop — 把复杂的东西，做成可以玩的小世界。</title>
-  <desc id="desc">五个原创互动实验：包灯、哈希兽、联邦群岛、夜巡 NOC、守门人（请求，请出示！）。</desc>
+  <desc id="desc">六个原创互动实验：包灯、哈希兽、联邦群岛、夜巡 NOC、守门人（请求，请出示！）、维度花房（Glassbloom）。</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#153642"/>
@@ -36,34 +36,34 @@
   <circle cx="120" cy="320" r="280" fill="url(#glow2)"/>
   <circle cx="1130" cy="260" r="260" fill="url(#glow3)"/>
 
-  <!-- faint hand-drawn trails behind the five little experiments -->
-  <path d="M744 38C890 6 1080 8 1234 41" fill="none" stroke="#7bcbbd" stroke-width="2" stroke-dasharray="3 10" stroke-linecap="round" opacity=".42"/>
-  <path d="M782 286c92 6 250 8 448-5" fill="none" stroke="#7bcbbd" stroke-width="1.5" stroke-dasharray="2 11" stroke-linecap="round" opacity=".28"/>
+  <!-- faint hand-drawn trails behind the six little experiments -->
+  <path d="M708 41C870 5 1080 8 1242 42" fill="none" stroke="#7bcbbd" stroke-width="2" stroke-dasharray="3 10" stroke-linecap="round" opacity=".42"/>
+  <path d="M712 286c98 7 265 8 494-5" fill="none" stroke="#7bcbbd" stroke-width="1.5" stroke-dasharray="2 11" stroke-linecap="round" opacity=".28"/>
   <g fill="#ffd05a">
-    <path d="M749 55l3.2 9.2 9.2 3.2-9.2 3.2-3.2 9.2-3.2-9.2-9.2-3.2 9.2-3.2Z" opacity=".9"/>
+    <path d="M693 56l3 8.6 8.6 3-8.6 3-3 8.6-3-8.6-8.6-3 8.6-3Z" opacity=".86"/>
     <circle cx="1247" cy="62" r="2.8"/>
   </g>
   <g fill="#79d6c4">
-    <circle cx="1008" cy="26" r="2.5"/>
-    <path d="M1240 255l2.4 6.8 6.8 2.4-6.8 2.4-2.4 6.8-2.4-6.8-6.8-2.4 6.8-2.4Z"/>
+    <circle cx="1008" cy="20" r="2.5"/>
+    <path d="M1246 261l2.4 6.8 6.8 2.4-6.8 2.4-2.4 6.8-2.4-6.8-6.8-2.4 6.8-2.4Z"/>
   </g>
 
   <!-- copy block -->
   <g font-family="'Cascadia Code','SFMono-Regular',Consolas,monospace">
     <text x="60" y="57" fill="#80d5c4" font-size="12.5" font-weight="600" letter-spacing="2.5">MHNECRAOT / TINY EXPERIMENTS LAB</text>
     <circle cx="741" cy="52" r="4" fill="#ef5b3f"/>
-    <text x="754" y="56" fill="#b6d3ca" font-size="10.5" font-weight="600" letter-spacing="1.5">NOW 05</text>
+    <text x="754" y="56" fill="#b6d3ca" font-size="10.5" font-weight="600" letter-spacing="1.5">NOW 06</text>
   </g>
   <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Noto Sans CJK SC',sans-serif" font-weight="900">
     <text x="57" y="133" fill="#f8f3df" font-size="53" letter-spacing="1">把复杂的东西，</text>
     <text x="57" y="207" fill="#f8f3df" font-size="53" letter-spacing="1">做成<tspan fill="#ffd05a">可以玩</tspan>的小世界。</text>
   </g>
   <path d="M60 232c65-8 133-8 198 0s133 8 198 0 132-8 196 1" fill="none" stroke="#ef5b3f" stroke-width="3.5" stroke-linecap="round" opacity=".9"/>
-  <text x="60" y="277" fill="#a8c4c0" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="14.5" font-weight="500" letter-spacing="1">网络工程 · 联邦学习 · 生成艺术 · 安全　/　五个原创互动实验，点开就能玩。</text>
+  <text x="60" y="277" fill="#a8c4c0" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="14.5" font-weight="500" letter-spacing="1">网络工程 · 联邦学习 · 生成艺术 · 安全 · 幻想　/　六个原创互动实验，点开就能玩。</text>
 
   <!-- Tile 01 · Packet Lantern -->
-  <g transform="translate(742 86) rotate(-8 51.66 77.1)">
-    <g transform="scale(.82)">
+  <g transform="translate(694 112) rotate(-8 45.36 67.68)">
+    <g transform="scale(.72)">
       <rect x="4" y="7" width="126" height="188" rx="26" fill="#06141b" opacity=".55"/>
       <rect width="126" height="188" rx="26" fill="#ffd05a" stroke="#091f29" stroke-width="4"/>
       <text x="18" y="31" fill="#12303c" font-family="'Cascadia Code',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1">01</text>
@@ -78,8 +78,8 @@
   </g>
 
   <!-- Tile 02 · Hashimal -->
-  <g transform="translate(841 70) rotate(-4 51.66 77.1)">
-    <g transform="scale(.82)">
+  <g transform="translate(785 100) rotate(-5 45.36 67.68)">
+    <g transform="scale(.72)">
       <rect x="4" y="7" width="126" height="188" rx="26" fill="#06141b" opacity=".55"/>
       <rect width="126" height="188" rx="26" fill="#d8ed86" stroke="#091f29" stroke-width="4"/>
       <text x="18" y="31" fill="#1d2b22" font-family="'Cascadia Code',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1">02</text>
@@ -98,8 +98,8 @@
   </g>
 
   <!-- Tile 03 · Federated Isles -->
-  <g transform="translate(940 54)">
-    <g transform="scale(.82)">
+  <g transform="translate(876 90) rotate(-2 45.36 67.68)">
+    <g transform="scale(.72)">
       <rect x="4" y="7" width="126" height="188" rx="26" fill="#06141b" opacity=".55"/>
       <rect width="126" height="188" rx="26" fill="#7bd3c7" stroke="#091f29" stroke-width="4"/>
       <text x="18" y="31" fill="#12303c" font-family="'Cascadia Code',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1">03</text>
@@ -120,8 +120,8 @@
   </g>
 
   <!-- Tile 04 · Campus Nightwatch -->
-  <g transform="translate(1039 70) rotate(4 51.66 77.1)">
-    <g transform="scale(.82)">
+  <g transform="translate(967 86) rotate(1 45.36 67.68)">
+    <g transform="scale(.72)">
       <rect x="4" y="7" width="126" height="188" rx="26" fill="#06141b" opacity=".55"/>
       <rect width="126" height="188" rx="26" fill="#1d1b46" stroke="#091f29" stroke-width="4"/>
       <text x="18" y="31" fill="#c7f36b" font-family="'Cascadia Code',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1">04</text>
@@ -139,8 +139,8 @@
   </g>
 
   <!-- Tile 05 · Request, Please! -->
-  <g transform="translate(1138 86) rotate(8 51.66 77.1)">
-    <g transform="scale(.82)">
+  <g transform="translate(1058 92) rotate(4 45.36 67.68)">
+    <g transform="scale(.72)">
       <rect x="4" y="7" width="126" height="188" rx="26" fill="#06141b" opacity=".55"/>
       <rect width="126" height="188" rx="26" fill="#ff4b91" stroke="#091f29" stroke-width="4"/>
       <text x="18" y="31" fill="#1a1424" font-family="'Cascadia Code',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1">05</text>
@@ -155,6 +155,46 @@
       </g>
       <text x="63" y="157" text-anchor="middle" fill="#1a1424" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="23" font-weight="900" letter-spacing="1.4">守门人</text>
       <text x="63" y="175" text-anchor="middle" fill="#1a1424" font-family="'Cascadia Code',Consolas,monospace" font-size="7.2" font-weight="700" letter-spacing=".7" opacity=".85">REQUEST, PLEASE!</text>
+    </g>
+  </g>
+
+  <!-- Tile 06 · Glassbloom -->
+  <g transform="translate(1149 106) rotate(7 45.36 67.68)">
+    <g transform="scale(.72)">
+      <rect x="4" y="7" width="126" height="188" rx="26" fill="#06141b" opacity=".55"/>
+      <rect width="126" height="188" rx="26" fill="#efdfff" stroke="#091f29" stroke-width="4"/>
+      <text x="18" y="31" fill="#1a1424" font-family="'Cascadia Code',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1">06</text>
+      <g fill="#ffd568" stroke="none">
+        <path d="M102 26l1.6 5 5 1.6-5 1.6-1.6 5-1.6-5-5-1.6 5-1.6Z"/>
+        <circle cx="23" cy="45" r="2.3"/>
+      </g>
+      <g fill="none" stroke="#14332d" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M63 133V94" stroke-width="4"/>
+        <path d="M62 114C49 115 40 104 38 92 51 91 60 100 62 114Z" fill="#70d4a5" stroke-width="2.6"/>
+        <path d="M65 104C77 104 85 95 88 83 76 83 68 91 65 104Z" fill="#70d4a5" stroke-width="2.6"/>
+      </g>
+      <g transform="translate(63 78)">
+        <g fill="#ff78ad" stroke="#14332d" stroke-width="1.7">
+          <ellipse rx="9" ry="22" transform="rotate(0) translate(0 -19)"/>
+          <ellipse rx="9" ry="22" transform="rotate(60) translate(0 -19)"/>
+          <ellipse rx="9" ry="22" transform="rotate(120) translate(0 -19)"/>
+          <ellipse rx="9" ry="22" transform="rotate(180) translate(0 -19)"/>
+          <ellipse rx="9" ry="22" transform="rotate(240) translate(0 -19)"/>
+          <ellipse rx="9" ry="22" transform="rotate(300) translate(0 -19)"/>
+        </g>
+        <g fill="#ffd263" stroke="#14332d" stroke-width="1.5">
+          <ellipse rx="5.5" ry="12" transform="rotate(30) translate(0 -11)"/>
+          <ellipse rx="5.5" ry="12" transform="rotate(90) translate(0 -11)"/>
+          <ellipse rx="5.5" ry="12" transform="rotate(150) translate(0 -11)"/>
+          <ellipse rx="5.5" ry="12" transform="rotate(210) translate(0 -11)"/>
+          <ellipse rx="5.5" ry="12" transform="rotate(270) translate(0 -11)"/>
+          <ellipse rx="5.5" ry="12" transform="rotate(330) translate(0 -11)"/>
+        </g>
+        <circle r="10.5" fill="#fff5ce" stroke="#14332d" stroke-width="2.2"/>
+        <circle cx="-3" cy="-3" r="2.1" fill="#fffdf2"/>
+      </g>
+      <text x="63" y="158" text-anchor="middle" fill="#1a1424" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="22" font-weight="900" letter-spacing="1">维度花房</text>
+      <text x="63" y="176" text-anchor="middle" fill="#1a1424" font-family="'Cascadia Code',Consolas,monospace" font-size="7.4" font-weight="700" letter-spacing="1.1" opacity=".85">GLASSBLOOM</text>
     </g>
   </g>
 </svg>
